@@ -1,0 +1,13 @@
+model:
+  name: bert-base-uncased
+  max_length: 256
+  dropout: 0.3
+
+training:
+  batch_size: 16
+  epochs: 3
+  lr: 2e-5
+
+paths:
+  model_path: artifacts/model/
+  tokenizer_path: artifacts/tokenizer/

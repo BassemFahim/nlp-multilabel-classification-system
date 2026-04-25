@@ -1,0 +1,65 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+
+venv/
+env/
+ENV/
+
+# Environment Variables
+
+.env
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+
+# Logs
+
+logs/
+*.log
+
+# Artifacts (models, tokenizers, outputs)
+
+artifacts/
+models/
+*.pt
+*.pth
+
+# Data files
+
+data/
+*.csv
+*.json
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# IDEs
+
+.vscode/
+.idea/
+
+# Pytest
+
+.pytest_cache/
+
+# Coverage
+
+.coverage
+htmlcov/
+
+# Docker
+
+*.dockerignore
+
+# Misc
+
+*.sqlite3
